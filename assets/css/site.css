@@ -17,7 +17,7 @@
     --terracotta: #a8583d;
     --paper:   #f2f0e6;
     --white:   #ffffff;
-    --ink:     #201f1a;
+    --ink:     #231F20;
     --ink-soft:#5c584c;
     --line:    #ded9c8;
     --max: 1180px;
@@ -258,7 +258,7 @@ section { padding: 72px 0; }
    ============================================================ */
 .btn { font-weight: 600; font-size: 0.92rem; text-decoration: none; padding: 13px 24px; border-radius: 8px; display: inline-block; }
 .btn-gold { background: var(--mineral); color: #23180a; }
-.btn-gold:hover { background: #c8933a; }
+.btn-gold:hover { background: #D9A23F; }
 .btn-outline { border: 1px solid rgba(243,243,236,0.4); color: #fff; }
 .btn-outline:hover { border-color: #fff; }
 .btn-outline-dark { border: 1px solid var(--ink); color: var(--ink); }
